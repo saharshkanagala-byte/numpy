@@ -1,0 +1,16 @@
+Steps:
+  Feed input. Data flows from lay to layer. Retrive Output
+    y = network(x,w)
+  Calculate the error"
+    E = 1/2(y*-y)^2
+  Adjust parameters using gradient descent
+
+  Start again
+
+Dense layer : y =  w * x +b
+
+The activation layer takes in some input neurons and passes them thorugh a activation layer
+
+Input is set by your data. MNIST images are 28×28 pixels, so 784.
+Output is set by the number of possible answers. There are 10 digits, so 10.
+Hidden layers are your choice, and there's no exact formula. Start around 40. If accuracy is poor, try 64 or 128. More neurons can learn more, but train more slowly and can memorize the training data.
